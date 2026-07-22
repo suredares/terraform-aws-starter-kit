@@ -4,8 +4,7 @@ Production-grade Terraform foundations in 10 minutes instead of a lost day:
 remote state done right, environment isolation, a multi-AZ VPC module,
 automatic tagging, and pre-commit guardrails that stop bad code before it ships.
 
-Built by an engineer with 13 years in infrastructure (AWS DevOps Pro,
-Terraform Associate) — this is the layout I wish every project I'd inherited had.
+This is the layout I wish every project I'd inherited had.
 
 ## What's inside
 
