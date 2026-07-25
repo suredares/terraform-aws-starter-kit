@@ -64,5 +64,5 @@ projects. Please don't resell or redistribute the kit itself.
 
 ## Support
 
-Questions or something not working on your setup? Email me via the store page —
+Questions or something not working on your setup? Email me via the store page -
 I answer within 48 hours.
