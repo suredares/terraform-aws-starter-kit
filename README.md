@@ -6,6 +6,8 @@ automatic tagging, and pre-commit guardrails that stop bad code before it ships.
 
 This is the layout I wish every project I'd inherited had.
 
+Full write-up: [Five Terraform state mistakes I keep seeing] (https://dev.to/sureshbabunarayanan/five-terraform-state-mistakes-i-keep-seeing-after-13-years-and-the-fixes-4kc6)
+
 ## What's inside
 
 ```
